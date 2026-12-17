@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jacob Gomez | Software Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#e6edf6;color:#1d2b42;font:1.05rem/1.6 -apple-system,Inter,system-ui,sans-serif;overflow-x:clip}
+.blob{position:fixed;width:60vmax;height:60vmax;border-radius:50%;filter:blur(80px);z-index:-1;animation:drift 16s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(30vw,25vh) scale(1.3)}}
+h1,h2{font-family:Fredoka,system-ui,sans-serif;font-weight:500;line-height:1;margin:0}
+ .intro{position:relative;overflow:hidden;background:radial-gradient(ellipse 65% 45% at 50% 28%,#ffffffa8,transparent 72%),linear-gradient(180deg,#eaf1fb 0%,#d5e2f2 56%,#c4d5e9 100%);color:#1d2b42}
+.hero{min-height:76vh;display:grid;align-content:center;justify-items:center;text-align:center;padding:3rem 1.25rem 1rem;position:relative;z-index:1}
+h1{font-size:clamp(4rem,17vw,11rem);background:linear-gradient(100deg,#1d2b42,#4d6fb3,#8a7cc4,#1d2b42);background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 9s linear infinite}
+@keyframes flow{to{background-position:300%}}
+#wave{display:block;width:100%;height:13rem;background:transparent;touch-action:pan-y;position:relative;z-index:1;margin-top:-1px}
+main{max-width:56rem;margin:auto;padding:5rem 1.25rem}
+.card{position:relative;min-height:14rem;border-radius:2rem;padding:2.5rem;margin-bottom:2rem;box-shadow:0 -10px 40px #1d2b4233;color:#fff}
+.card h2{font-size:clamp(2.2rem,7vw,4rem)}
+.card a,.dark a{color:#fff}
+.in{opacity:0;transform:translateY(3rem);transition:.7s}.in.on{opacity:1;transform:none}
+.glass{background:#ffffff99;border:1px solid #fff;border-radius:2rem;padding:2rem;margin:2rem 0;backdrop-filter:blur(16px)}
+a{color:#2f5688}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.in{opacity:1;transform:none}}
+</style>
+
+<style>
+.intro{isolation:isolate}
+.intro::after{content:"";position:absolute;inset:auto 0 0;height:15rem;background:linear-gradient(180deg,transparent,#e6edf6);pointer-events:none;z-index:0}
+.hero h1{filter:drop-shadow(0 8px 30px #91aaff33)}
+.roleline{margin:.7rem 0 .25rem;color:#29466e;font-size:clamp(.95rem,2vw,1.2rem);font-weight:600;letter-spacing:.04em}
+.intro-copy{max-width:48rem;margin:.6rem auto 1rem;color:#c4d1eb;font-size:clamp(.95rem,1.7vw,1.08rem)}
+.intro-tags,.intro-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.65rem;margin:.8rem 0}
+.intro-tags span{border:1px solid #ffffffc9;background:#ffffff80;color:#29466e;border-radius:999px;padding:.25rem .75rem;font-size:.82rem}
+.intro-actions a{display:inline-block;text-decoration:none;border:1px solid #9db8ff88;border-radius:999px;padding:.55rem 1.1rem;color:#fff;background:#ffffff0b}
+.intro-actions a:first-child{background:#294d7c;border-color:#294d7c;color:#fff}
+.proof-points{display:flex;justify-content:center;flex-wrap:wrap;gap:2.5rem;margin:1.2rem 0 .3rem}
+.proof-points div{display:grid;gap:0;text-align:center}
+.proof-points strong{font-size:1.45rem;color:#1d3557;line-height:1.2}
+.proof-points span{font-size:.75rem;color:#506783}
+@media(max-width:600px){.hero{min-height:74vh;padding-top:2rem}.proof-points{gap:1.25rem}.proof-points strong{font-size:1.2rem}}
+</style>
+
+</head>
+<body>
+<div class="blob" style="background:#a9c3ee;top:-20vmax;left:-10vmax"></div>
+<div class="blob" style="background:#cabdec;bottom:-25vmax;right:0;animation-duration:21s"></div>
+<section class="intro">
+<header class="hero">
+<svg width="48" height="66" viewBox="0 0 100 140" aria-hidden="true"><path fill="#c7d7ff" d="M50 0Q51 52 88 55Q51 58 50 140Q49 58 12 55Q49 52 50 0Z"/></svg>
+<h1>Jacob<br>Gomez</h1>
+<p class="roleline">Software Engineer | Full-Stack Development | Machine Learning</p>
+<p class="intro-copy">Computer Science graduate with hands-on experience building backend APIs, database-backed applications, and machine learning pipelines. I bring a combination of technical problem-solving and real-world customer-facing operations experience.</p>
+<div class="intro-tags"><span>Python</span><span>FastAPI</span><span>SQL</span><span>JavaScript</span><span>React</span></div>
+<div class="intro-actions"><a href="resume.pdf">View Resume ↓</a><a href="mailto:jacob_gomez2012@yahoo.com">Contact Me</a></div>
+<div class="proof-points">
+<div><strong>250</strong><span>Units managed</span></div>
+<div><strong>100+</strong><span>Clients served yearly</span></div>
+<div><strong>99%</strong><span>Client satisfaction</span></div>
+</div>
+</header>
+<canvas id="wave" aria-hidden="true"></canvas>
+</section>
+<button id="view">List view</button>
+<main id="gallery"><div id="stage"><svg id="sun" viewBox="0 0 100 140" aria-hidden="true"><path fill="#fff" d="M50 0Q51 52 88 55Q51 58 50 140Q49 58 12 55Q49 52 50 0Z"/></svg>
+<article style="background:#1d2b42"><h2>RentPilot</h2><p>Full-stack rental and property-management software. Built backend API functionality, relational data models, and application workflows using Python, FastAPI, SQLAlchemy, and JavaScript.</p><a href="https://github.com/JacobGomez1/RentPilot">Source code</a></article>
+<article style="background:#4a5396"><h2>Health risk prediction</h2><p>Built an end-to-end machine-learning pipeline using 1,000 environmental records and 34 features. Benchmarked regression models and tuned a Random Forest to an R² of 0.974.</p><a href="https://github.com/JacobGomez1/ai-health-risk-prediction">Source code</a></article>
+<article style="background:#2b6777"><h2>NorthStar</h2><p>Project details coming soon.</p><a href="https://github.com/JacobGomez1/NorthStar">Source code</a> </article>
+<article style="background:#3f5a7d"><h2>Professional experience</h2><p><strong>Leasing Agent · Canyon Resort at Great Hills</strong><br>Managed leasing workflows for 250 units, coordinating tours, applications, follow-ups, and accurate digital records.</p><p><strong>Apartment Locator · Texas Apartment Experts</strong><br>Matched 100+ clients annually to rental properties and maintained a 99% client satisfaction rate.</p></article>
+<article style="background:#655a96"><h2>Education & skills</h2><p><strong>B.S. Computer Science</strong> · Western Governors University<br><strong>A.A.S.</strong> · Coastal Bend College</p><p>Python · JavaScript · SQL · FastAPI · SQLAlchemy · Pandas · Scikit-Learn · Git · Linux</p><p>Certifications: ITIL 4 Foundation · Linux Essentials</p></article>
+<article style="background:#1d2b42"><h2>Let’s talk</h2><p>jacob_gomez2012@yahoo.com</p><a href="mailto:jacob_gomez2012@yahoo.com">Email</a> <a href="resume.pdf">Resume</a> <a href="https://linkedin.com/in/jacob-gomez-300803221">LinkedIn</a> </article>
+</div></main>
+<script>
+const c=document.getElementById('wave'),g=c.getContext('2d'),calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W,H,mx=-999,my=0,power=0,target=0;
+function size(){const r=devicePixelRatio||1;W=c.clientWidth;H=c.clientHeight;c.width=W*r;c.height=H*r;g.setTransform(r,0,0,r,0,0);if(calm)draw(0)}
+function star(x,y,s){g.beginPath();g.moveTo(x,y-s*1.5);g.quadraticCurveTo(x,y,x+s,y);g.quadraticCurveTo(x,y,x,y+s*1.5);g.quadraticCurveTo(x,y,x-s,y);g.quadraticCurveTo(x,y,x,y-s*1.5);g.fill()}
+function draw(t){g.clearRect(0,0,W,H);power+=(target-power)*.06;
+for(let row=0;row<4;row++)for(let x=0;x<=W+24;x+=24){
+const near=Math.exp(-(((x-mx)/90)**2))*power;
+const y=H/2+(row-1.5)*24+Math.sin(x/90+t/900+row*.6)*18+(my-H/2)*near*.6+Math.sin(x/22-t/180)*near*14;
+g.fillStyle=`rgba(${49+near*24},${78+near*30},${125+near*35},${.28+row*.1+near*.48})`;star(x,y,2.5+near*4)}}
+c.onpointermove=c.onpointerdown=e=>{const r=c.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top;target=calm?0:1};
+c.onpointerleave=c.onpointercancel=()=>target=0;
+addEventListener('resize',size);size();
+if(!calm)(function loop(t){draw(t||0);requestAnimationFrame(loop)})();
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')));
+document.querySelectorAll('.in').forEach(x=>io.observe(x));
+</script>
+<style>
+#name{display:block;width:min(94vw,48rem);height:min(48vw,22rem);touch-action:pan-y}
+h1.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.card{--rx:0deg;--ry:0deg;--x:50%;transform:perspective(900px) rotateX(var(--rx)) rotateY(var(--ry));transition:transform .15s}
+.card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:linear-gradient(115deg,transparent calc(var(--x) - 25%),#7ff5ff55 calc(var(--x) - 8%),#ffffff55 var(--x),#ff9ee855 calc(var(--x) + 8%),transparent calc(var(--x) + 25%))}
+.card:hover::after{opacity:1}
+</style>
+<script>
+(()=>{const h=document.querySelector('h1'),n=document.createElement('canvas');n.id='name';n.setAttribute('aria-hidden','true');h.before(n);h.className='sr';
+const g=n.getContext('2d'),calm=matchMedia('(prefers-reduced-motion: reduce)').matches;let W,H,S=[],px=-999,py=-999;
+function build(){const r=devicePixelRatio||1;W=n.clientWidth;H=n.clientHeight;n.width=W*r;n.height=H*r;g.setTransform(r,0,0,r,0,0);
+const o=document.createElement('canvas');o.width=W;o.height=H;const q=o.getContext('2d');q.textAlign='center';q.textBaseline='middle';q.font=`500 ${Math.min(W*.3,H*.48)}px Fredoka, system-ui`;q.fillText('Jacob',W/2,H*.27);q.fillText('Gomez',W/2,H*.73);
+const d=q.getImageData(0,0,W,H).data,step=W<500?5:7;S=[];
+for(let y=0;y<H;y+=step)for(let x=0;x<W;x+=step)if(d[(y*W+x)*4+3]>128)S.push({hx:x,hy:y,x:calm?x:Math.random()*W,y:calm?y:Math.random()*H,s:step*.55});
+if(calm)draw(0)}
+function draw(t){g.clearRect(0,0,W,H);for(const a of S){const dx=a.x-px,dy=a.y-py,l=Math.hypot(dx,dy);if(l<60&&l>0){a.x+=dx/l*(60-l)*.2;a.y+=dy/l*(60-l)*.2}a.x+=(a.hx-a.x)*.06;a.y+=(a.hy-a.y)*.06;
+const s=a.s;g.fillStyle=`hsl(${235+Math.sin(a.hx/90+t/900)*30} 45% 36%)`;g.beginPath();g.moveTo(a.x,a.y-s*1.4);g.quadraticCurveTo(a.x,a.y,a.x+s,a.y);g.quadraticCurveTo(a.x,a.y,a.x,a.y+s*1.4);g.quadraticCurveTo(a.x,a.y,a.x-s,a.y);g.quadraticCurveTo(a.x,a.y,a.x,a.y-s*1.4);g.fill()}}
+n.onpointermove=n.onpointerdown=e=>{const r=n.getBoundingClientRect();px=e.clientX-r.left;py=e.clientY-r.top};
+n.onpointerleave=n.onpointercancel=()=>px=py=-999;
+let last=innerWidth;addEventListener('resize',()=>{if(innerWidth!==last){last=innerWidth;build()}});
+document.fonts.load('500 100px Fredoka').catch(()=>{}).then(()=>{build();if(!calm)(function loop(t){draw(t||0);requestAnimationFrame(loop)})()});
+if(!calm)document.querySelectorAll('.card').forEach(c=>{c.onpointermove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.setProperty('--x',x*100+'%');c.style.setProperty('--ry',(x-.5)*10+'deg');c.style.setProperty('--rx',(.5-y)*10+'deg')};c.onpointerleave=()=>{c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')}})})();
+</script>
+<style>
+#gallery{max-width:none;padding:0;height:450vh;background:#0e1730}
+#stage{position:sticky;top:0;height:100vh;overflow:hidden;background:radial-gradient(ellipse 60% 25% at 50% 45%,#8a7cc466,transparent 70%),radial-gradient(ellipse at 15% 20%,#4d6fb366,transparent 45%),radial-gradient(ellipse at 85% 80%,#2b677766,transparent 45%),#0e1730}
+#stage::before{content:"";position:absolute;width:2px;height:2px;border-radius:50%;box-shadow:966px 621px #fff9,422px 811px #fff9,1961px 317px #fff9,369px 136px #fff9,81px 822px #fff9,2250px 592px #fff9,241px 454px #fff9,2131px 1099px #fff9,1475px 566px #fff9,707px 217px #fff9,1072px 439px #fff9,105px 1312px #fff9,1066px 556px #fff9,792px 337px #fff9,1269px 593px #fff9,1525px 177px #fff9,1382px 1375px #fff9,1588px 1036px #fff9,1019px 364px #fff9,1013px 969px #fff9,1146px 182px #fff9,2243px 614px #fff9,29px 597px #fff9,2344px 638px #fff9,2082px 399px #fff9,1695px 867px #fff9,1180px 882px #fff9,1848px 330px #fff9,955px 624px #fff9,1063px 88px #fff9,332px 94px #fff9,1895px 1282px #fff9,1148px 1062px #fff9,2189px 1327px #fff9,1930px 702px #fff9,594px 1379px #fff9,801px 136px #fff9,1690px 415px #fff9,1806px 565px #fff9,752px 728px #fff9,1785px 1205px #fff9,1313px 1299px #fff9,2287px 406px #fff9,1325px 206px #fff9,252px 468px #fff9,1136px 1192px #fff9,972px 250px #fff9,1356px 363px #fff9,1191px 940px #fff9,105px 87px #fff9,1462px 169px #fff9,1170px 1382px #fff9,1339px 37px #fff9,1322px 591px #fff9,1317px 313px #fff9,1681px 1270px #fff9,318px 600px #fff9,784px 909px #fff9,1196px 279px #fff9,1024px 781px #fff9,650px 678px #fff9,2347px 19px #fff9,1488px 91px #fff9,1862px 347px #fff9,1495px 742px #fff9,1189px 1170px #fff9,397px 899px #fff9,848px 868px #fff9,851px 232px #fff9,243px 127px #fff9,226px 345px #fff9,612px 1242px #fff9,167px 1118px #fff9,2009px 1193px #fff9,1020px 658px #fff9,145px 250px #fff9,2167px 599px #fff9,1676px 1334px #fff9,820px 978px #fff9,826px 495px #fff9,1797px 840px #fff9,2014px 75px #fff9,897px 862px #fff9,1816px 509px #fff9,1752px 441px #fff9,2042px 384px #fff9,129px 75px #fff9,1041px 518px #fff9,992px 1076px #fff9,852px 474px #fff9,1708px 535px #fff9,580px 665px #fff9,210px 644px #fff9,2315px 239px #fff9,2333px 825px #fff9,165px 1012px #fff9,1587px 190px #fff9,1761px 431px #fff9,2344px 338px #fff9,1378px 606px #fff9,1930px 1315px #fff9,1290px 860px #fff9,2162px 440px #fff9,1098px 693px #fff9,1606px 1016px #fff9,304px 573px #fff9,783px 91px #fff9,1617px 1268px #fff9,522px 551px #fff9,247px 342px #fff9,1902px 1165px #fff9,1934px 826px #fff9,1599px 447px #fff9,13px 432px #fff9,642px 26px #fff9,1054px 237px #fff9,1621px 780px #fff9,910px 1127px #fff9,218px 413px #fff9,663px 1375px #fff9,1354px 1151px #fff9,1931px 1078px #fff9,1800px 54px #fff9,323px 70px #fff9,462px 1001px #fff9,2297px 526px #fff9,568px 84px #fff9,1485px 163px #fff9,2142px 21px #fff9,1216px 710px #fff9,306px 174px #fff9,2225px 929px #fff9,1561px 420px #fff9,1274px 795px #fff9,957px 996px #fff9,1638px 194px #fff9,316px 234px #fff9,1498px 1049px #fff9,1777px 851px #fff9,1819px 137px #fff9,802px 1304px #fff9,1238px 980px #fff9,1730px 242px #fff9,2286px 342px #fff9,1522px 333px #fff9,722px 305px #fff9,1337px 1012px #fff9,1386px 529px #fff9,2219px 9px #fff9,691px 11px #fff9,1277px 247px #fff9,2232px 226px #fff9,1992px 1230px #fff9,1983px 1077px #fff9,310px 1066px #fff9,1005px 842px #fff9,1201px 730px #fff9,938px 369px #fff9,6px 1385px #fff9,216px 1248px #fff9,1283px 1114px #fff9,1912px 1163px #fff9,1251px 1037px #fff9,1805px 1255px #fff9,1810px 802px #fff9,576px 515px #fff9,1483px 1355px #fff9,1392px 272px #fff9,1775px 169px #fff9,589px 1383px #fff9}
+#sun{position:absolute;left:50%;top:40%;width:5rem;height:7rem;margin:-3.5rem 0 0 -2.5rem;z-index:50;filter:drop-shadow(0 0 12px #fff) drop-shadow(0 0 40px #9fb8ff) drop-shadow(0 0 90px #8a7cc4)}
+#stage article{position:absolute;left:50%;top:40%;width:min(78vw,24rem);height:min(40vh,17rem);box-sizing:border-box;margin:calc(min(40vh,17rem)/-2) 0 0 calc(min(78vw,24rem)/-2);padding:1.25rem 1.5rem;overflow:auto;border-radius:1rem;border:1px solid #fff7;color:#fff;box-shadow:1px 1px #8fa3cc,2px 2px #8294bd,3px 3px #7585ae,4px 4px #68769f,5px 5px #5b6790,6px 6px #4e5881,7px 7px #414972,8px 8px #343a63,0 30px 60px #000a}
+#stage h2{font-size:clamp(1.5rem,5vw,2.2rem);margin-bottom:.6rem}
+#stage p{margin:.4rem 0}#stage a{color:#fff;margin-right:1rem}
+#view{display:block;margin:1.5rem auto;font:inherit;border:1px solid #1d2b42;background:none;color:#1d2b42;border-radius:2rem;padding:.4rem 1.2rem;cursor:pointer}
+.list#gallery{height:auto}.list #stage{position:static;height:auto;overflow:hidden;padding:1rem}.list #sun{display:none}
+.list #stage article{position:relative;left:auto;top:auto;width:auto;max-width:44rem;height:auto;margin:0 auto 1.5rem;transform:none!important;filter:none!important}
+</style>
+<script>
+(()=>{const m=document.getElementById('gallery'),v=document.getElementById('view'),P=[...m.querySelectorAll('article')],step=Math.PI*2/P.length;
+const span=()=>m.offsetHeight-innerHeight;
+function place(){const at=Math.min(1,Math.max(0,-m.getBoundingClientRect().top/span()))*(P.length-1);
+P.forEach((e,i)=>{const t=(i-at)*step,s=Math.sin(t),c=Math.cos(t),near=(c+1)/2;
+e.style.transform=`translate(${s*Math.min(innerWidth*.34,480)}px,${c*innerHeight*.29}px) scale(${.45+.55*near}) perspective(900px) rotateY(${-s*40}deg)`;
+e.style.filter=`brightness(${.55+.45*near})`;e.style.zIndex=Math.round(50+c*40)})}
+const go=i=>scrollTo({top:m.offsetTop+span()*i/(P.length-1),behavior:'smooth'});
+P.forEach((e,i)=>{e.onclick=ev=>{if(!m.classList.contains('list')&&!ev.target.closest('a'))go(i)};e.addEventListener('focusin',ev=>{if(!m.classList.contains('list')&&ev.target.matches(':focus-visible'))go(i)})});
+v.onclick=()=>{v.textContent=m.classList.toggle('list')?'Orbit view':'List view';place()};
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)v.click();
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);place()})();
+</script>
+</body>
+</html>
